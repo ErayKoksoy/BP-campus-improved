@@ -42,7 +42,7 @@ else
                 <div class="quicklinks-header">
                     <h3>@Loc["MyShortcuts"]</h3>
                     <div class="quicklinks-buttons">
-                        <button class="quicklinks-edit-button" @onclick="() => Nav.NavigateTo(GetQuicklinksUrl())">
+                        <button class="quicklinks-edit-button" @onclick="() => Nav.NavigateTo(GetQuicklinksUrl())" aria-label="Snelkoppelingen bewerken">
                             <MudIcon Icon="@Icons.Material.Rounded.Edit" Size="Size.Small" Title="Edit"/>
                         </button>
                     </div>
@@ -114,7 +114,7 @@ else
 
         <!-- NEWS CAROUSSEL 3-->
         <MudItem xs="12" lg="12">
-            <div Class="carousel-space mx-lg-10">
+                <div Class="carousel-space mx-lg-10">
                 <NewsCarousel News="_carouselNews" ShowIndicators="false"/>
             </div>
         </MudItem>

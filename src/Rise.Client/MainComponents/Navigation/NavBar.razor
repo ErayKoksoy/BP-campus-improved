@@ -42,7 +42,7 @@
             
             <AuthorizeView>
                 <Authorized>
-                    <a href="studentenkaart"><i class="fa-regular fa-address-card" style="font-size: 20px; color: #fff; padding: 12px;"></i></a>
+                    <a href="studentenkaart" aria-label="studentenkaart"><i class="fa-regular fa-address-card" style="font-size: 20px; color: #fff; padding: 12px;"></i></a>
                 </Authorized>
                 <NotAuthorized />
             </AuthorizeView>
@@ -50,7 +50,7 @@
             @if (IsAuthenticated)
             {
                 <div class="notification-wrapper">
-                    <MudIconButton Href="notificaties" Icon="@Icons.Material.Filled.Notifications" Color="Color.Inherit" />
+                    <MudIconButton Href="notificaties" Icon="@Icons.Material.Filled.Notifications" Color="Color.Inherit" aria-label="notificaties" />
                     @if (_unreadCount > 0)
                     {
                         <span class="notification-badge"></span>
