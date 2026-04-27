@@ -11,10 +11,13 @@
     <MudIconButton Icon="@CurrentIcon"
                    Color="Color.Inherit"
                    OnClick="ToggleMenu"
-                   Class="hamburger-btn" />
+                   Class="hamburger-btn" 
+                   aria-label="Menu"
+                   aria-expanded="@_isMenuOpen"
+                   aria-controls="main-navigation" />
     @if (_isMenuOpen)
     {
-        <div class="hamburger-fullscreen">
+        <div class="hamburger-fullscreen" id="main-navigation">
             <div class="hamburger-header">
                 <img src="@($"{Config["ImageBasePath"]}/HOGENT_Logo_Wit.png")" alt="@Loc["HogentLogo"]" style="height:38px;" />
                 <MudSpacer />
