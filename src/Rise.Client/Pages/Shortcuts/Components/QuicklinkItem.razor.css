@@ -46,3 +46,8 @@ a {
     font-weight: 700;
     font-size: 0.8rem;
 }
+
+a:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 3px;
+}
