@@ -1,6 +1,8 @@
 @using Microsoft.Extensions.Localization
 @using Blazor.WebAssembly.DynamicCulture    
 @using Rise.Client.Resources.MainComponents.Dashboard
+@using Rise.Shared.News
+@using Rise.Shared.Events
 @inject IConfiguration Config
 
 @inject IStringLocalizer<Dashboard> Loc
@@ -24,7 +26,9 @@
                 @foreach (var article in News)
                 {
                     <MudCarouselItem Class="event-carousel-item" Transition="Transition.Slide">
-                        <a href="/nieuws-en-events/nieuws/@article.Id" class="carousel-item-link">
+                        <a href="/nieuws-en-events/nieuws/@article.Id"
+                           class="carousel-item-link"
+                           aria-label="@GetAriaForNews(article)">
                             <div class="carousel-item-content" style="background-image: url('@($"{Config["ImageBasePath"]}/{@article.ImageUrl}")');">
                                 <div class="gradient-overlay"></div>
                                 <div class="carousel-text">
@@ -45,7 +49,9 @@
                 @foreach (var article in Events)
                 {
                     <MudCarouselItem Class="event-carousel-item" Transition="Transition.Slide">
-                        <a href="/nieuws-en-events/events/@article.Id" class="carousel-item-link">
+                        <a href="/nieuws-en-events/events/@article.Id"
+                           class="carousel-item-link"
+                           aria-label="@GetAriaForEvent(article)">
                             <div class="carousel-item-content" style="background-image: url('@($"{Config["ImageBasePath"]}/{@article.ImageUrl}")');">
                                 <div class="gradient-overlay"></div>
                                 <div class="carousel-text">
@@ -62,3 +68,15 @@
         </ChildContent>
     </MudCarousel>
 </div>
+
+@code {
+    private string GetAriaForNews(NewsDto.Index article)
+        => $"Nieuws: {article.Title}";
+
+    private string GetAriaForEvent(EventDto.Index article)
+    {
+        // Formatteer datum voor voorleesbaarheid; gebruikt huidige cultuur.
+        var dateText = article.Date.Date.ToString("d MMMM", System.Globalization.CultureInfo.CurrentCulture);
+        return $"Evenement: {article.Title}. Datum: {dateText}.";
+    }
+}

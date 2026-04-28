@@ -7,7 +7,7 @@
 
 <LanguageTrackProvider OnInitializeEvent="provider => provider.RegisterComponent(this)" />
 
-<div class="alert-section">
+<div class="alert-section" tabindex="0" role="region">
     <MudAlert Severity="Severity.Info">
         <span>@Loc["Absences"]</span><br/> 
         @string.Join(", ", Abscences ?? Enumerable.Empty<string>()) @( (Abscences?.Count ?? 0) == 1 ? Loc["IsAbsentToday"] : Loc["AreAbsentToday"] )
