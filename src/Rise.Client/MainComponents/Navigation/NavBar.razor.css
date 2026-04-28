@@ -22,3 +22,18 @@
     background: var(--secondary-color);
     border: 2px solid var(--secondary-color);
 }
+
+::deep a[href="studentenkaart"]:focus-visible,
+::deep a[href="studentenkaart"]:focus,
+::deep .notification-wrapper .mud-icon-button[aria-label="notificaties"]:focus-visible,
+::deep .notification-wrapper .mud-icon-button[aria-label="notificaties"]:focus,
+::deep button[aria-label="Menu"]:focus-visible,
+::deep button[aria-label="Menu"]:focus,
+::deep .mud-menu-button:focus-visible,
+::deep .mud-menu-button:focus,
+::deep .mud-icon-button:focus-visible,
+::deep .mud-icon-button:focus {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
