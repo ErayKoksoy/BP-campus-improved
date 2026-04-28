@@ -2554,7 +2554,7 @@ public class DbSeeder(
 
         // Repeat timetable over a few weeks
         // =================================
-        var endRepeatDate = new DateTime(2026, 4, 30);
+        var endRepeatDate = new DateTime(2026, 9, 30);
         foreach (var baseLd in baseLessonData)
         {
             var duration = baseLd.End - baseLd.Start;
