@@ -1,0 +1,20 @@
+/* Component-scoped CSS — applies only to the SchoonmeersenMap component (campus page)
+   Makes keyboard focus clearly visible by drawing a red focus border for interactive
+   SVG anchors and other focusable elements inside the map.
+*/
+
+.map-svg a:focus-visible,
+.map-svg [role="button"]:focus-visible,
+.map-svg [tabindex]:focus-visible {
+  outline: 3px solid #d32f2f;   /* visible red border */
+  outline-offset: 3px;
+  box-shadow: 0 0 0 4px rgba(211,47,47,0.12); /* subtle halo for contrast */
+}
+
+/* Fallback for browsers without :focus-visible support (keeps mouse focus unaffected) */
+.map-svg a:focus,
+.map-svg [role="button"]:focus,
+.map-svg [tabindex]:focus {
+  outline: 3px solid #d32f2f !important;
+  outline-offset: 3px !important;
+}
