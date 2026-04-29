@@ -893,3 +893,20 @@ LOADING OVERRIDE
     background-color: white;
 }
 
+/* Restore visible focus for all interactive controls (keyboard users) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[mudblazor-component],
+.mud-icon-button:focus-visible,
+.mud-button-root:focus-visible,
+.mud-menu-button:focus-visible,
+[role="link"]:focus-visible,
+[tabindex]:focus-visible {
+    outline: 3px solid #ff9900;
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
