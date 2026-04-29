@@ -13,7 +13,7 @@
                    OnClick="ToggleMenu"
                    Class="hamburger-btn" 
                    aria-label="Menu"
-                   aria-expanded="@_isMenuOpen"
+                   aria-expanded="@(_isMenuOpen ? "true" : "false")"
                    aria-controls="main-navigation" />
     @if (_isMenuOpen)
     {
