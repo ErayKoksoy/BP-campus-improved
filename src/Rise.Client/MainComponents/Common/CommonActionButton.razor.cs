@@ -6,4 +6,6 @@ public partial class CommonActionButton
 {
     [Parameter] public string Text { get; set; } = "";
     [Parameter] public EventCallback OnClick { get; set; }
+
+    [Parameter] public string AriaLabel { get; set; } = "";
 }
