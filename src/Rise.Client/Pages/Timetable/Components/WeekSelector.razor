@@ -1,11 +1,11 @@
 <div class="week-selector">
     <div class="arrow-left">
-        <button @onclick="PreviousWeek">
+        <button tabindex="0" aria-label="vorige week" @onclick="PreviousWeek">
             <i class="fa-solid fa-arrow-left"></i>
         </button>
     </div>
 
-    <div class="current-week">
+    <div class="current-week" tabindex="0" aria-label="Huidige week:">
         <div>
             <p><strong>Week @_week</strong></p>
             <p>@_currentDate.ToString("dd MMMM yyyy")</p>
@@ -13,7 +13,7 @@
     </div>
 
     <div class="arrow-right">
-        <button @onclick="NextWeek">
+        <button tabindex="0" aria-label="volgende week" @onclick="NextWeek">
             <i class="fa-solid fa-arrow-right"></i>
         </button>
     </div>
