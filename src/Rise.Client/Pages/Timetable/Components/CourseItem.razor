@@ -1,6 +1,6 @@
 @using Rise.Shared.Lessons
 
-<div class="class-schedule-block" @onclick="() => OnCourseSelected.InvokeAsync(Course!.Id)">
+<div tabindex="0" aria-label="@($"les: {Course.Name}, Begint om {Course.Start:HH.mm}.")" class="class-schedule-block" @onclick="() => OnCourseSelected.InvokeAsync(Course!.Id)">
     @if (Course is not null)
     {
         <TimeBlock StartTime="@Course.Start" EndTime="@Course.End"/>
