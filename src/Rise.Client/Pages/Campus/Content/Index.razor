@@ -60,11 +60,11 @@
         <div class="bottom-buttons">
             @if (_campus != null)
             {
-                <a tabindex="0" href="/campus/@_campus.Id" aria-label="Campusgegevens">
+                <a tabindex="0" role="button" href="/campus/@_campus.Id" aria-label="Campusgegevens">
                     <MudIcon Icon="@Icons.Material.Filled.Info" Size="Size.Medium"/>
                 </a>
             }
-            <a tabindex="0" aria-label="Campus selecteren" @onclick="SelectCampus">
+            <a tabindex="0" role="button" aria-label="Campus selecteren" @onclick="SelectCampus">
                 <MudIcon Icon="@Icons.Material.Filled.LocationCity" Size="Size.Medium"/>
             </a>
         </div>
