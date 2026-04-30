@@ -3,7 +3,7 @@
          margin-top:@(BackLinkUrl is null ? "20px" : "0")">
     @if (BackLinkUrl is not null)
     {
-        <a href="@BackLinkUrl" class="back-link" style="margin-bottom:@(Title is null ? "0" : "10px")">
+        <a tabindex="0" role="button" aria-label="vorige pagina" href="@BackLinkUrl" class="back-link" style="margin-bottom:@(Title is null ? "0" : "10px")">
             <MudIcon Icon="@Icons.Material.Filled.ArrowRightAlt" Title="Back"/>
         </a>
     }
