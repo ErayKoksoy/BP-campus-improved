@@ -1,5 +1,5 @@
 <div class="select is-fullwidth">
-    <select @onchange="OnSelectedCourseChanged">
+    <select tabindex="0" aria-label="filter op cursus" @onchange="OnSelectedCourseChanged">
         <option value="">@Label</option>
         @foreach (var course in Courses)
         {

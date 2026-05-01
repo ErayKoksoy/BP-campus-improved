@@ -7,7 +7,7 @@
 @inject IStringLocalizer<Deadline> Loc
 @inject NavigationManager Nav
 
-<div class="deadline-card @(IsLoading ? "loading" : "")">
+<div tabindex="0" role="link" aria-label="Deadline: @Deadline.Title, Vervaldatum: @Deadline.DueDate.ToString("dd MMMM yyyy", System.Globalization.CultureInfo.GetCultureInfo("nl-NL"))" class="deadline-card @(IsLoading ? "loading" : "")">
     <div class="event-content" @onclick="OnClick">
         <DateBlock Date="@Deadline.DueDate" MonthFormat="MMM" />
         <div class="deadline-info">

@@ -1,5 +1,5 @@
 <div class="sort-toggle">
-    <button @onclick="ToggleSort" title="@GetSortTitle()">
+    <button tabindex="0" aria-label="@($"Sorteren op: {GetSortLabel()}")" @onclick="ToggleSort" title="@GetSortTitle()">
         <span>@GetSortLabel()</span>
         <span class="icon">
             @if (SortOption == "Ascending")
