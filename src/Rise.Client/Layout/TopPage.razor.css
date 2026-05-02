@@ -33,7 +33,7 @@
 .week-info p {
     margin-top: 5px;
     font-size: 0.9rem;
-    color: darkgrey;
+/*    color: darkgrey;*/
 }
 
 @media(min-width: 600px) {

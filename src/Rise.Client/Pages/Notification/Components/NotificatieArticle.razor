@@ -17,7 +17,8 @@
 
     @if (Notification is not null)
     {
-        <div class="notificatie-card swipe-card @(Notification.IsRead ? "" : "unread")"
+        <div tabindex="0" role="button" aria-label="@($"Notificatie: {Notification.Title}")" 
+             class="notificatie-card swipe-card @(Notification.IsRead ? "" : "unread")"
              style="@CardStyle"
              @onclick="OnClick">
             <MudIcon Icon="@(Notification.IsRead? Icons.Material.Outlined.MarkEmailRead : Icons.Material.Rounded.Mail)"
