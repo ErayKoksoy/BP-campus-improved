@@ -23,7 +23,7 @@
     border: 2px solid var(--secondary-color);
 }
 
-::deep a[href="studentenkaart"]:focus-visible,
+/*::deep a[href="studentenkaart"]:focus-visible,
 ::deep a[href="studentenkaart"]:focus,
 ::deep .notification-wrapper .mud-icon-button[aria-label="notificaties"]:focus-visible,
 ::deep .notification-wrapper .mud-icon-button[aria-label="notificaties"]:focus,
@@ -36,4 +36,25 @@
     outline: 3px solid var(--secondary-color);
     outline-offset: 3px;
     border-radius: 6px;
+}*/
+
+/* zichtbare focus alleen voor keyboard users */
+::deep a[href="studentenkaart"]:focus-visible,
+::deep .notification-wrapper .mud-icon-button[aria-label="notificaties"]:focus-visible,
+::deep button[aria-label="Menu"]:focus-visible,
+::deep .mud-menu-button:focus-visible,
+::deep .mud-icon-button:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+/* verwijder outline wanneer het element wel focus heeft maar NIET focus-visible (meestal muisklik) */
+::deep a[href="studentenkaart"]:focus:not(:focus-visible),
+::deep .notification-wrapper .mud-icon-button[aria-label="notificaties"]:focus:not(:focus-visible),
+::deep button[aria-label="Menu"]:focus:not(:focus-visible),
+::deep .mud-menu-button:focus:not(:focus-visible),
+::deep .mud-icon-button:focus:not(:focus-visible) {
+    outline: none;
+    box-shadow: none;
 }
