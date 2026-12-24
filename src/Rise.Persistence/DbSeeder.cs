@@ -2554,7 +2554,7 @@ public class DbSeeder(
 
         // Repeat timetable over a few weeks
         // =================================
-        var endRepeatDate = new DateTime(2026, 9, 30);
+        var endRepeatDate = new DateTime(2027, 9, 30);
         foreach (var baseLd in baseLessonData)
         {
             var duration = baseLd.End - baseLd.Start;
@@ -2604,32 +2604,32 @@ public class DbSeeder(
         {
             Title = "RISE Project Proposal",
             Description = "Submit initial project proposal for RISE course",
-            StartDate = new DateTime(2026, 2, 20, 12, 30, 0),
-            DueDate = new DateTime(2026, 3, 1, 23, 59, 0)
+            StartDate = new DateTime(2027, 2, 20, 12, 30, 0),
+            DueDate = new DateTime(2027, 3, 1, 23, 59, 0)
         };
 
         var deadline2 = new Deadline
         {
             Title = "RISE Midterm Review",
             Description = "Present midterm progress for RISE project",
-            StartDate = new DateTime(2026,3, 1, 23, 59, 0),
-            DueDate = new DateTime(2026, 4, 15, 12, 30, 0)
+            StartDate = new DateTime(2027,3, 1, 23, 59, 0),
+            DueDate = new DateTime(2027, 4, 15, 12, 30, 0)
         };
 
         var deadline3 = new Deadline
         {
             Title = "RISE Final Submission",
             Description = "Submit final proof of concept and report",
-            StartDate = new DateTime(2026, 4, 15, 12, 30, 0),
-            DueDate = new DateTime(2026, 6, 30, 23, 59, 0)
+            StartDate = new DateTime(2027, 4, 15, 12, 30, 0),
+            DueDate = new DateTime(2027, 6, 30, 23, 59, 0)
         };
 
         var deadline4 = new Deadline
         {
             Title = "Indienen onderzoeksvoorstel",
             Description = "Formulier invullen omtrent je onderzoeksvoorstel, hoofdvraag, deelvragen,...",
-            StartDate = new DateTime(2026, 4, 29, 23, 59, 0),
-            DueDate = new DateTime(2026, 10, 15, 12, 30, 0)
+            StartDate = new DateTime(2026, 11, 29, 23, 59, 0),
+            DueDate = new DateTime(2026, 12, 15, 12, 30, 0)
         };
 
 

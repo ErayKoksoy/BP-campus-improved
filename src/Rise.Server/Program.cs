@@ -47,8 +47,9 @@ try
             // var connectionString = builder.Configuration.GetConnectionString("DatabaseConnection") ??
             //                     throw new InvalidOperationException("Connection string 'DatabaseConnection' not found.");
 
-            var connectionString = Environment.GetEnvironmentVariable("DB_CONNECTION");
-            Log.Information($"URL:  {connectionString}");
+            var connectionString = Environment.GetEnvironmentVariable("DB_CONNECTION")
+                ?? throw new InvalidOperationException("Environment variable DB_CONNECTION is not set.");
+            Log.Information("Database connection configured.");
             o.UseMySql(connectionString, new MySqlServerVersion(new Version(8, 0, 35))); // Swap Sqlite for your database provider (e.g. Sql Server, MySQL, PostgreSQL, etc.).
             o.EnableDetailedErrors();
             if (builder.Environment.IsDevelopment())
